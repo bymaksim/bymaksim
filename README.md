@@ -6,11 +6,11 @@ I'm an independent developer and designer interested in building minimal, though
 
 ## Featured projects
 
-### [CLIP.](https://github.com/Maksim231203/clip-macos)
+### [CLIP.](https://github.com/bymaksim/clip-macos)
 
-A lightweight, native clipboard manager for macOS. Clipboard history, instant paste, circular quick actions and native drag & drop. Free, open source and privacy-focused.
+A lightweight, native clipboard manager for macOS. Clipboard history, instant paste, circular quick actions and native drag & drop. Free, open source and privacy-focused. [Download CLIP.](https://github.com/bymaksim/clip-macos/releases/tag/v1.0.4)
 
-<a href="https://github.com/Maksim231203/clip-macos"><img src="assets/clip-history.png" width="340" alt="CLIP. history panel showing sample text, an image, a URL and a code snippet"></a>
+<a href="https://github.com/bymaksim/clip-macos"><img src="assets/clip-history.png" width="340" alt="CLIP. history panel showing sample text, an image, a URL and a code snippet"></a>
 
 ## Tools & technologies
 
