@@ -1,0 +1,23 @@
+![Less, but better. Design · Code · Create.](assets/banner.svg)
+
+## Hi, I'm Maksim.
+
+I'm an independent developer and designer interested in building minimal, thoughtful digital products. I enjoy exploring the intersection of software, design and everyday usability.
+
+## Featured projects
+
+### [CLIP.](https://github.com/Maksim231203/clip-macos)
+
+A lightweight, native clipboard manager for macOS. Clipboard history, instant paste, circular quick actions and native drag & drop. Free, open source and privacy-focused.
+
+<a href="https://github.com/Maksim231203/clip-macos"><img src="assets/clip-history.png" width="340" alt="CLIP. history panel showing sample text, an image, a URL and a code snippet"></a>
+
+## Tools & technologies
+
+Swift · SwiftUI · AppKit · Git
+
+## Philosophy
+
+Useful software.  
+Thoughtful design.  
+Less, but better.

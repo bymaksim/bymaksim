@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="360" viewBox="0 0 1120 360" role="img" aria-labelledby="title description">
+  <title id="title">Less, but better.</title>
+  <desc id="description">Design · Code · Create. A burgundy banner with cream pinstripes.</desc>
+  <defs>
+    <linearGradient id="wine" x1="0" x2="1" y1="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#481C29"/><stop offset="1" stop-color="#28151C"/>
+    </linearGradient>
+  </defs>
+  <rect width="1120" height="360" rx="18" fill="url(#wine)"/>
+  <rect x="17" y="17" width="1086" height="326" rx="9" fill="none" stroke="#B5A3A8" stroke-opacity=".35"/>
+  <path d="M56 42v276m9-276v276m9-276v276M1046 42v276m9-276v276m9-276v276" fill="none" stroke="#F4EBDD" stroke-opacity=".53"/>
+  <text x="560" y="180" text-anchor="middle" fill="#F4EBDD" font-family="Baskerville, Georgia, serif" font-size="90" letter-spacing="-2">Less, but better.</text>
+  <path d="M511 213h98" stroke="#B5A3A8" stroke-opacity=".66"/>
+  <text x="560" y="259" text-anchor="middle" fill="#F4EBDD" font-family="Arial, sans-serif" font-size="19" letter-spacing="6">DESIGN · CODE · CREATE</text>
+</svg>
