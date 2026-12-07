@@ -12,6 +12,12 @@ A lightweight, native clipboard manager for macOS. Clipboard history, instant pa
 
 <a href="https://github.com/bymaksim/clip-macos"><img src="assets/clip-history.png" width="340" alt="CLIP. history panel showing sample text, an image, a URL and a code snippet"></a>
 
+### [FLIP.](https://github.com/bymaksim/flip-macos)
+
+Convert files without breaking your flow. A lightweight native macOS utility for conversion and compression during drag & drop. Free. Private. Open source. [Download FLIP.](https://github.com/bymaksim/flip-macos/releases/tag/v1.0.0)
+
+<a href="https://github.com/bymaksim/flip-macos"><img src="https://raw.githubusercontent.com/bymaksim/flip-macos/main/Docs/Media/convert.jpg" width="340" alt="FLIP. Liquid Glass conversion menu"></a>
+
 ## Tools & technologies
 
 Swift · SwiftUI · AppKit · Git
